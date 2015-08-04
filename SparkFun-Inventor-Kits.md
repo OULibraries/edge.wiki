@@ -1,0 +1,3 @@
+At The Edge we have 10 SparkFun Inventor Kits (SIKs) available for use in the lab. These kits contain an [Arduino](https://www.arduino.cc/) clone, called a "RedBoard" supplied by [SparkFun](http://sparkfun.com) electronics and are a great set of electronic components to help you start to explore the possibilities and capabilities of Microcontrollers.
+
+* [SIK Guide](https://cdn.sparkfun.com/datasheets/Kits/RedBoard_SIK_3.2.pdf) - provides circuits for exploring the various components included in the kit. These tutorials will take you through the basic process of wiring up various circuits and programming in the Arduino language to make the microcontroller behave as you want for your needs.
