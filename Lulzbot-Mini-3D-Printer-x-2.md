@@ -1,11 +1,5 @@
 ## Specifications 
 ```
-Warranty and Support
-30 day money-back guarantee
-One-year warranty
-One-year customer support
-Additional 1, 2, or 3 Year Extended Warranty Available!
-Printing
 Print Surface: Heated borosilicate glass bed covered with PEI print surface
 Print Area: 152mm x 152mm x 158mm (6in x 6in x 6.2in)
 Print Volume: 3,650 cm3 (223 in3) of usable space
