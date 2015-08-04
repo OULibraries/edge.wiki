@@ -9,6 +9,7 @@ Welcome to The Edge wiki. This site will help you learn about the various compon
 
 * [[What is a 3D printer?]]
 * [[3D Printers]]
+* [[Lynda.com Training Videos]]
 
 ## Microcontrollers
 
