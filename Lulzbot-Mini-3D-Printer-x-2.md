@@ -1,3 +1,6 @@
+## Description
+[The Lulzbot mini 3D](https://www.lulzbot.com/products/lulzbot-mini-3d-printer) is a low-cost workhorse of a 3D printer.
+
 ## Specifications 
 ```
 Print Surface: Heated borosilicate glass bed covered with PEI print surface
