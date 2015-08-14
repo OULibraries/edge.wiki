@@ -1,4 +1,8 @@
-## Specifications 
+## Overview
+
+The TAZ 5 is a large-format 3D printer capable of printing many materials. It has an 11"x11"x11" build area and a versatile et of capabilities. 
+
+## Specifications
 
 * Print Surface: Heated borosilicate glass bed covered with PEI print surface. Separate bed preparation is recommended when printing with flexible filaments, which can be found on the Flexystruder and FlexyDually Tool Head pages respectively.
 * Print Area: 298mm x 275mm x 250mm (11.7in x 10.8in x 9.8in)
