@@ -4,6 +4,8 @@ In this two hour workshop we'll get you started with 3D printing.  We'll give yo
 ## What is a 3D printer
 A 3D printer is a piece of technology that is capable of taking 3D designs and printing them out as physical objects. There are several technologies for 3D printers, but here in the OU Libraries we have Fused Deposition Modeling or FDM 3D printers. These printers take a plastic filament, heat it to its melting point and extrude the filament through a small nozzle. This works in conjunction with a set of precision stepper motors which can move the nozzle and the printer's bed around to enable plastic to be deposited in successive layers.
 
+![LulzBot Mini](https://upload.wikimedia.org/wikipedia/commons/6/69/LulzBot_Mini_3D_Printer.jpg)
+
 ## The parts
 
 ### 3D Model
