@@ -18,6 +18,16 @@ In order to print a 3D model on a 3D printer, it is necessary to take the 3D mod
 
 ![The 1st-65th slice of the wireframe model ](http://i.imgur.com/CiSynio.png)
 
+### Overhangs
+Because we're building up a hot material in successive layers, it is possible for our material to not cool fast enough before the next layer is deposited. In these cases the pull of gravity on the object could cause the object to sag during the print. Cura has an "Overhangs" view which can help us make a determination if the overhangs in our project are severe enough for us to need to address them.  Depending on the type of object you're building you can address some overhang issues by how you orient the part on the build platform. Some designs can be rotated in such a way that all overhangs are eliminated. If you are not able to eliminate overhangs and you think based on looking at the slice view that there will be problems with sagging, you may need support material, talked about in the next section. 
+[http://i.imgur.com/agcQ1a0.png](Overhanging areas in red)
+
+### Support material
+
+![Support Material](http://i.imgur.com/6cqubvo.png)
+
+
+
 ### The filament
 Filament is extruded plastic which is extruded at a uniform size and wound to a spool. These spools can be loaded into the 3D printer which will then extrude them. Slicing software will often let you set the particular type of Filament you're using (choosing from common types). Here at The EDGE we tend to use PLA filament as it has lower odor (because it is derived from Corn), but our printers are capable of printing with a wide range of filament types. It is possible to print with ABS and HIPS filament at the EDGE as well, but we recommend you begin with PLA. PLA filament has one down-side, it can become exceptionally brittle and will sometimes break mid-print. To aleviate this do not use the feeder tube (on the Lulzbot TAZ 5) and just allow the extruder to pull directly from the spool.  Before you start a print job on your own it is always a good idea to look at the spool and make sure your GCode and printer settings are appropriate for the type of filament you've chosen. When you have selected a filament color and type, you always want to double-check that the temperature you have configured is appropriate for the filament you're loading.  If the temperature is too hot you could cause a poor and messy print, if it is too low the filament will not extrude and you could gum up the extruder mechanism.  Lets learn more about the extruder.
 
@@ -44,4 +54,3 @@ Cura is a piece of software that can take STL file(s) and prepare them for print
 Tinker CAD is an easy to use web-based CAD tool which will enable you to make simple designs and download them as STL files that you can keep. We will use TinkerCAD to make a simple keychain or name plate with your name on it and print them all out together on the large TAZ 5 printer. After the workshop you will be able to come back and pick up your print job.
 
 [TinkerCAD](http://www.tinkercad.com
-
