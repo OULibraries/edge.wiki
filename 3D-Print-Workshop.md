@@ -37,6 +37,8 @@ Filament is extruded plastic which is extruded at a uniform size and wound to a 
 ### The extruder
 The extruder is a mechanism which feeds filament through a nozzle on the "hot end" in order for it to be deposited in layers. The extruder works using a pair of wheels, one with a rough groove with barbs that can grip onto the plastic and an idler wheel which serves to press the filament into the teeth. The Lulzbot printers and the MakerBot have slightly different extruder designs, but the common feature is that there is a locking mechanism which needs to be released in order to load/change filament. 
 
+![The TAZ 5's extruder](http://i.imgur.com/BsclbpQ.png)
+
 ### Printer Bed 
 The Lulzbot printers have heated bed assemblies, these help with the initial adhesion of the part to the bed, and they also help with part removal when the print job is over. Depending on the type of filament you're using, various bed temperatures can be set during the print and during removal of the part from the bed. Following these guidelines for the filament you're using will help you to ensure high-quality prints.
 
