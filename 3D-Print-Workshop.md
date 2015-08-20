@@ -42,7 +42,7 @@ This is the extruder assembly:
 ![The TAZ 5's extruder](http://i.imgur.com/BsclbpQ.png)
 
 A hobbed bolt: 
-[Hobbed Bolt](https://www.lulzbot.com/sites/default/files/styles/uc_product_full/public/p/newimages/2012/11/DSC_0016.JPG?itok=_iRocYc9)
+![Hobbed Bolt](https://www.lulzbot.com/sites/default/files/styles/uc_product_full/public/p/newimages/2012/11/DSC_0016.JPG?itok=_iRocYc9)
 
 ### Printer Bed 
 The Lulzbot printers have heated bed assemblies, these help with the initial adhesion of the part to the bed, and they also help with part removal when the print job is over. Depending on the type of filament you're using, various bed temperatures can be set during the print and during removal of the part from the bed. Following these guidelines for the filament you're using will help you to ensure high-quality prints.
