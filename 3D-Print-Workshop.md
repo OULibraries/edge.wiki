@@ -20,7 +20,8 @@ In order to print a 3D model on a 3D printer, it is necessary to take the 3D mod
 
 ### Overhangs
 Because we're building up a hot material in successive layers, it is possible for our material to not cool fast enough before the next layer is deposited. In these cases the pull of gravity on the object could cause the object to sag during the print. Cura has an "Overhangs" view which can help us make a determination if the overhangs in our project are severe enough for us to need to address them.  Depending on the type of object you're building you can address some overhang issues by how you orient the part on the build platform. Some designs can be rotated in such a way that all overhangs are eliminated. If you are not able to eliminate overhangs and you think based on looking at the slice view that there will be problems with sagging, you may need support material, talked about in the next section. 
-[http://i.imgur.com/agcQ1a0.png](Overhanging areas in red)
+
+![http://i.imgur.com/agcQ1a0.png](Overhanging areas in red)
 
 ### Support material
 
