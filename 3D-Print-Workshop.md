@@ -56,4 +56,4 @@ Cura is a piece of software that can take STL file(s) and prepare them for print
 ### Tinker CAD 
 Tinker CAD is an easy to use web-based CAD tool which will enable you to make simple designs and download them as STL files that you can keep. We will use TinkerCAD to make a simple keychain or name plate with your name on it and print them all out together on the large TAZ 5 printer. After the workshop you will be able to come back and pick up your print job.
 
-[TinkerCAD](http://www.tinkercad.com
+[TinkerCAD](http://www.tinkercad.com)
