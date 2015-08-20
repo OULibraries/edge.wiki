@@ -24,6 +24,8 @@ Because we're building up a hot material in successive layers, it is possible fo
 
 ### Support material
 
+Support material is material that is laid down in order to support areas where there might be sagging. This material can be removed after the build by breaking it away using small tools like pliers, dental pics, emory boards etc. It can be quite tedious to remove support material, so it isn't always worth doing. Another consideration is whether or not support material will be deposited in an area where it might be impossible to remove. Depending on your design, this may or may not be an issue. Although we do not have the technology in this lab, it is possible to use a special kind of filament on a dual-extruder 3D printer, where one material is say PLA and the other is ABS plastic, and through a chemical process the PLA could be removed leaving only ABS. In our lab, you'll have to clean the parts yourself if you choose to use support material. Support material does make it possible that would otherwise be impossible to print because of sagging that would take place in the hot material.
+
 ![Support Material](http://i.imgur.com/6cqubvo.png)
 
 
