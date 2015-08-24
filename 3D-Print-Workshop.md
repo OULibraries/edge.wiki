@@ -1,3 +1,7 @@
+
+These notes are meant to be notes for an instructor of a hands-on short course introducing 3D printers to University Library patrons. The idea is to demystify much of the technology of a 3D printer, starting with software, moving on to hardware and then demonstrating a 3D printable design and running the print job on a printer.
+-----
+
 # Overview
 In this two hour workshop we'll get you started with 3D printing.  We'll give you an overview of the technology, talk about our 3D printers and freely available software tools you can use to design your own parts. We'll finish by working to design a simple keychain with your name on it using TinkerCad
 
