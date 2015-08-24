@@ -55,8 +55,10 @@ The Lulzbot printers have heated bed assemblies, these help with the initial adh
 
 ### Bed leveling
 It is important to have a level bed when printing to ensure a good quality print. As the print head moves around the bed you want it to keep a uniform distance from the build, so the bed being very level is the first step in ensuring quality prints. In our facility the printer bed level is checked on a weekly basis and adjustments are made throughout the week when noticed. You should not have to adjust the level screws, but if you do please follow the following procedures (depending on printer)
+
+#### Bed leveling references
 * Lulzbot Mini Level - This printer self-levels before each print.
-* [[Lulzbot TAZ Bed Level]] 
+* [[Lulzbot TAZ Bed Leveling]] 
 * [[MakerBot Bed Level]]
 
 ### CURA 
