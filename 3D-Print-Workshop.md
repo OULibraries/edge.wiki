@@ -1,5 +1,7 @@
+# Intro
 
 These notes are meant to be notes for an instructor of a hands-on short course introducing 3D printers to University Library patrons. The idea is to demystify much of the technology of a 3D printer, starting with software, moving on to hardware and then demonstrating a 3D printable design and running the print job on a printer.
+
 -----
 
 # Overview
