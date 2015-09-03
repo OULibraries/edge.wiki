@@ -31,3 +31,16 @@ Find material for prefab primitives
 Build tether script to tie together primitives
 Modify gravity component to allow for slow fall
 hit play + deal with any compile errors
+
+### OVAL
+
+Current collaborators include (among others) the OU's College of Architecture, who are incorporating the technology into their coursework as early as Spring 2016; an interdisciplinary research team at Cornell University, who have shared their research data on the feasibility of cell-membrane like structures on Titan (Saturn's moon) for interactive visualization; NASA Goddard – who are gleaning insight on the interaction of stellar wind given off by a binary star system via 3D models; and, finally, the Sam Noble Museum of Natural History, who are exploring the tool as a means to analyze archaeological specimens.
+
+### How You Can Help
+
+* Hardware
+
+* Feature Requests
+
+* 
+
