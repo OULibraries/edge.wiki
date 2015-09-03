@@ -20,3 +20,14 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 ◾Morpheus 
 
+###Benefits of VR
+
+Scale and perspective are completely (and instantaneously) malleable in this virtual space, and data layers can be activated and made visible at will. The experience literally emulates being embedded in the environment with all the motions of you body emulated in the environment. Most important, we are networking the units together so users can be located anywhere and yet be connected together, and with a teacher/instructor for the learning experience.
+
+###Step By Step 
+Prefab primitive + skymap + OVR package import - to start
+First, of course, "Create Project", then import assets/packages
+Find material for prefab primitives
+Build tether script to tie together primitives
+Modify gravity component to allow for slow fall
+hit play + deal with any compile errors
