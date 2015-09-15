@@ -5,8 +5,9 @@ These notes are intended to be used by the instructor of a short, hands-on cours
 This is a workshop designed to introduce students to the basic concepts/software behind virtual reality development at OU Libraries. We will be discussing the hardware and software used to-date, and will guide students through the steps necessary to create a simple VR app using Unity 3D software.
 
 ## Learning Objectives
-* Construct simple scripts in C# and JavaScript and attach them to objects in order to explain the workflow used to create VR environments.
-* Identify technologies used in VR development at OU.
+* Explain the hardware and software used in VR Development at OU.
+* 
+* Construct simple scripts in C# and JavaScript and attach them to objects in order to explain behaviors of VR objects.
 
 
 ## What is Virtual Reality?
