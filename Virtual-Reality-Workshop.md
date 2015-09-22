@@ -13,19 +13,25 @@ This is a workshop designed to introduce students to the basic concepts/software
 ## The Tools
 ### Hardware
 
-*Oculus 
+* Oculus 
 
 ![Oculus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
 
-◦Consumer Model (imminent) 
+** Consumer Model (imminent) 
 
-*Vive 
+* Vive 
 
-*Morpheus 
+* Morpheus 
 
 ### Software
-*Unity
-*Unreal
+* Unity
+** Free, what we currently use.
+* Unreal
+** Free, not implemented here yet.
+
+## Unity
+
+
 
 ## What is Virtual Reality?
 
