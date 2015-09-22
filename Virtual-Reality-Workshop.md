@@ -9,24 +9,28 @@ This is a workshop designed to introduce students to the basic concepts/software
 * 
 * Construct simple scripts in C# and JavaScript and attach them to objects in order to explain behaviors of VR objects.
 
-
-## What is Virtual Reality?
-
+## The Lesson
 ### The Tools
+# Hardware
 
-•Oculus 
+*Oculus 
 
 ![Oculus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
 
 ◦Consumer Model (imminent) 
 
-◦Competitors 
+*Vive 
 
+*Morpheus 
 
-◾Vive 
+# Software
+*Unity
+*Unreal
 
+## What is Virtual Reality?
 
-◾Morpheus 
+### The Tools
+
 
 ###Benefits of VR
 
