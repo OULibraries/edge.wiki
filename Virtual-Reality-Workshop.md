@@ -6,7 +6,7 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 # Learning Objectives
 * Explain the hardware and software used in VR Development at OU.
-* 
+
 * Construct simple scripts in C# and JavaScript and attach them to objects in order to explain behaviors of VR objects.
 
 # The Lesson
@@ -17,20 +17,20 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 ![Oculus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
 
-** Consumer Model (imminent) 
+* Consumer Model (imminent) 
 
 * Vive 
 
 * Morpheus 
 
 ### Software
-* Unity
-** Free, what we currently use.
+* Unity & MonoDevelop/Visual Studio
+    * Free, what we currently use.
 * Unreal
-** Free, not implemented here yet.
+    * Free, not implemented here yet.
 
 ## Unity
-
+Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex VR experiences. 
 
 
 ## What is Virtual Reality?
