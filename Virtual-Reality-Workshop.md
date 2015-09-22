@@ -1,17 +1,17 @@
-## Intro  
+# Intro  
 These notes are intended to be used by the instructor of a short, hands-on course for VR development using Unity 3D game engine. The goals of this course are to introduce students to VR hardware and software currently in use (Oculus Rift, Leap Motion, Unity 3D) and give them the opportunity to see and use them firsthand. 
 
-## Overview
+# Overview
 This is a workshop designed to introduce students to the basic concepts/software behind virtual reality development at OU Libraries. We will be discussing the hardware and software used to-date, and will guide students through the steps necessary to create a simple VR app using Unity 3D software.
 
-## Learning Objectives
+# Learning Objectives
 * Explain the hardware and software used in VR Development at OU.
 * 
 * Construct simple scripts in C# and JavaScript and attach them to objects in order to explain behaviors of VR objects.
 
-## The Lesson
-### The Tools
-# Hardware
+# The Lesson
+## The Tools
+### Hardware
 
 *Oculus 
 
@@ -23,7 +23,7 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 *Morpheus 
 
-# Software
+### Software
 *Unity
 *Unreal
 
