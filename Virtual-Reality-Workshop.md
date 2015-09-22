@@ -6,8 +6,7 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 # Learning Objectives
 * Explain the hardware and software used in VR Development at OU.
-
-* Construct simple scripts in C# and JavaScript and attach them to objects in order to explain behaviors of VR objects.
+* Create a simple game using physics and input controls in order to demonstrate knowledge of Unity workflows that  drive VR development.
 
 # The Lesson
 ## The Tools
@@ -17,11 +16,14 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 ![Oculus DK2](https://dbvc4uanumi2d.cloudfront.net/cdn/4.5.18/wp-content/themes/oculus/img/order/dk2-product.jpg)
 
-* Consumer Model (imminent) 
+    * Consumer Model (imminent) 
+    * Only provides support for Windows
 
 * Vive 
+    * HTC and the Valve Corporation
 
 * Morpheus 
+    * Sony
 
 ### Software
 * Unity & MonoDevelop/Visual Studio
@@ -29,8 +31,18 @@ This is a workshop designed to introduce students to the basic concepts/software
 * Unreal
     * Free, not implemented here yet.
 
-## Unity
-Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex VR experiences. 
+## Unity - Currently version 5.2.1
+When we talk about VR development, we're really talking about game development. Oculus and other VR technologies are born from and driven by the world of video games, so we use video game development tools to create VR experiences. The most important of these is Unity, which will be a large focus in the workshop today.
+
+Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex, multiplayer VR experiences. Unity has a very intuitive interface for crafting and manipulating objects and scenes
+
+
+
+
+
+
+
+
 
 
 ## What is Virtual Reality?
