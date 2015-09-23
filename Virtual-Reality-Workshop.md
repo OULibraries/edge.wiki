@@ -33,7 +33,7 @@ This is a workshop designed to introduce students to the basic concepts/software
 When we talk about VR development, we're really talking about game development. Oculus and other VR technologies are born from and driven by the world of video games, so we use video game development tools to create VR experiences. The most important of these is Unity, which will be a large focus in the workshop today.
 
 Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex, multiplayer VR experiences. Unity has a very intuitive interface for crafting and manipulating objects and scenes:
-
+![Unity Inspector](http://sites.google.com/site/adamsjlp/UnityInspector.png)
 
 
 
