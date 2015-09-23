@@ -45,6 +45,7 @@ This brings us to a new, empty project. We are now viewing the Unity Editor. Thi
 ![Unity Editor](http://sites.google.com/site/adamsjlp/UnityEditor.png)
 
 Components to highlight:
+
 1. Hierarchy
     * This is where GameObjects, Lights, Cameras are arranged. You can click on an item here to select it and view its components in the Inspector.
 1. Scene View
@@ -58,7 +59,10 @@ Components to highlight:
 1. Game View
     * This is what the game will actually look like. If you hit the "play" button, this is where you will see the action happening.
 
+Our "empty" scene actually begins with two items in the Hierarchy by default. One is a Directional Light, and one is the Main Camera. These are two special kinds of objects that Unity has. To understand why they're special, though, we're going to add a third object to our scene (a primitive sphere).
 
+To create a sphere:
+GameObject > 3D Object > Sphere
 
 
 
