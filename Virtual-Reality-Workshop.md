@@ -74,7 +74,7 @@ Before we get too far, let's practice importing assets/packages. We'll just do a
 
 **Assets** > **Import Package** > **Environment**
 
-Notice how these now appear in the Project pane. You can now drag and drop these into the scene or hierarchy.
+Notice how these now appear in the Project pane. You can now drag and drop these into the scene or hierarchy. Let's add **GrassHillAlbedo** to the Cube and **CliffAlbedoSpecular** to the Sphere.
 
 
 ### Components
