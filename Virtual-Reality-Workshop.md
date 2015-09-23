@@ -104,6 +104,7 @@ Let's alter the **Transform** of the Cube first. Let's set the **position** to (
 
 ### C# script we'll eventually write: 
 
+```
 using UnityEngine;
 using System.Collections;
 
@@ -139,6 +140,7 @@ public class BallMovement : MonoBehaviour {
 		grounded = true;
 	}
 }
+```
 
 
 
