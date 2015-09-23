@@ -51,7 +51,7 @@ Components to highlight:
 1. Scene View
     * This is the "behind-the-scenes" view of the game area. You can directly select and manipulate objects here.
 1. Inspector
-    * This is where you can view the components attached to different objects, including physics, effects, scripts, etc.
+    * This is where you can view the components attached to different objects, including physics, effects, scripts, etc. (more on this in a minute)
 1. Project Pane
     * This is where all of your assets will be viewed and accessible
 1. Console
@@ -59,11 +59,30 @@ Components to highlight:
 1. Game View
     * This is what the game will actually look like. If you hit the "play" button, this is where you will see the action happening.
 
-Our "empty" scene actually begins with two items in the Hierarchy by default. One is a Directional Light, and one is the Main Camera. These are two special kinds of objects that Unity has. To understand why they're special, though, we're going to add a third object to our scene (a primitive sphere).
+Our "empty" scene actually begins with two items in the Hierarchy by default. One is a **Directional Light**, and one is the **Main Camera**. These are two special kinds of objects that Unity has. To understand why they're special, though, we're going to add a third object to our scene (a primitive sphere).
 
-To create a sphere:
-GameObject > 3D Object > Sphere
+To create a sphere: **GameObject** > **3D Object** > **Sphere**
 
+This now appears in the Hierarchy and in the Scene View.
+
+In the Hierarchy, select the **Directional Light** and then use the rotation controls in Scene View to show how the Directional Light works (like the sun, it comes from just one direction and objects can cast shadows, including our Sphere). Select the **Main Camera** to show how it is our view into the scene.
+
+Before we move on, add a primitive **Cube**.
+
+### Components
+
+Select **Cube** in the Hierarchy. In the Inspector, note the list of Components that has appeared. Components are the things that describe **what an object is** and **how it behaves**. There should be five components on the cube by default.
+
+3. Transform
+    * Describes the **position**, **rotation**, and **scale** of an object. Without this, there is no object.
+3. Mesh Filter
+    * Is the **idea** of an object's shape. It's like a blueprint for an object.
+3. Box Collider
+    * If we have physics, this is the thing that tells us where an object detects collisions. This one is in the shape of a box.
+3. Mesh Renderer
+    * This is what renders - obviously - the material of an object (how it looks).
+3. Default-Material
+    * Plain white material that comes as a default on primitive objects.
 
 
 
