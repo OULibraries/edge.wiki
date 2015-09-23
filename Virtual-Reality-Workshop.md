@@ -74,7 +74,11 @@ Before we get too far, let's practice importing assets/packages. We'll just do a
 
 **Assets** > **Import Package** > **Environment**
 
-Notice how these now appear in the Project pane. You can now drag and drop these into the scene or hierarchy. Let's add **GrassHillAlbedo** to the Cube and **CliffAlbedoSpecular** to the Sphere.
+Notice how these now appear in the Project pane. You can now drag and drop these into the scene or hierarchy. Let's add **GrassHillAlbedo** to the Cube and **CliffAlbedoSpecular** to the Sphere. Applying these 2D Textures to 3D objects will automatically create materials for them.
+
+**Materials** : Describes the physical-qualities appearance of an object (shiny, reflective, rough, etc.). Can contain multiple Textures. Are applied to objects.
+
+**Textures** : 2D images that are applied to materials, which are in turn applied to objects. Provide color information, etc.
 
 
 ### Components
