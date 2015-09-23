@@ -35,13 +35,16 @@ When we talk about VR development, we're really talking about game development. 
 Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex, multiplayer VR experiences.
 
 ### Starting a New Project
-
-
+2. Open up Unity
+2. Select "3D," and do not import any asset packages for now
+2. Name the project, i.e. "NewProject"
+2. Create Project!
 
 ### The Unity Editor
-Unity has a very intuitive interface for crafting and manipulating objects and scenes:
+This brings us to a new, empty project. We are now viewing the Unity Editor. This is Unity's interface for crafting and manipulating objects and scenes:
 ![Unity Editor](http://sites.google.com/site/adamsjlp/UnityEditor.png)
 
+Components to highlight:
 1. Hierarchy
     * This is where GameObjects, Lights, Cameras are arranged. You can click on an item here to select it and view its components in the Inspector.
 1. Scene View
