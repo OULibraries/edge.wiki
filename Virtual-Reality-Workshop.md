@@ -32,9 +32,16 @@ This is a workshop designed to introduce students to the basic concepts/software
 ## Unity - Currently version 5.2.1
 When we talk about VR development, we're really talking about game development. Oculus and other VR technologies are born from and driven by the world of video games, so we use video game development tools to create VR experiences. The most important of these is Unity, which will be a large focus in the workshop today.
 
-Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex, multiplayer VR experiences. Unity has a very intuitive interface for crafting and manipulating objects and scenes:
+Unity3D is a professional-grade game development platform. The Enterprise version comes with a bit more on the corporate support side, but the free edition has almost all of the features and access to a great community that can answer most questions. It can create everything from a simple 2D game like Snake all the way up to complex, multiplayer VR experiences.
+
+### Starting a New Project
+
+
+
+### The Unity Editor
+Unity has a very intuitive interface for crafting and manipulating objects and scenes:
 ![Unity Editor](http://sites.google.com/site/adamsjlp/UnityEditor.png)
-### Explain each piece of the Editor
+
 1. Hierarchy
     * This is where GameObjects, Lights, Cameras are arranged. You can click on an item here to select it and view its components in the Inspector.
 1. Scene View
