@@ -69,6 +69,14 @@ In the Hierarchy, select the **Directional Light** and then use the rotation con
 
 Before we move on, add a primitive **Cube**.
 
+### Importing Assets
+Before we get too far, let's practice importing assets/packages. We'll just do a standard package to start, but you can import packages that you download from various places (i.e. Oculus, Leap Motion).
+
+**Assets** > **Import Package** > **Environment**
+
+Notice how these now appear in the Project pane. You can now drag and drop these into the scene or hierarchy.
+
+
 ### Components
 
 Select **Cube** in the Hierarchy. In the Inspector, note the list of Components that has appeared. Components are the things that describe **what an object is** and **how it behaves**. There should be five components on the cube by default.
@@ -76,7 +84,7 @@ Select **Cube** in the Hierarchy. In the Inspector, note the list of Components 
 3. Transform
     * Describes the **position**, **rotation**, and **scale** of an object. Without this, there is no object.
 3. Mesh Filter
-    * Is the **idea** of an object's shape. It's like a blueprint for an object.
+    * Is the idea of an object's shape. It's like a blueprint for an object.
 3. Box Collider
     * If we have physics, this is the thing that tells us where an object detects collisions. This one is in the shape of a box.
 3. Mesh Renderer
@@ -84,7 +92,9 @@ Select **Cube** in the Hierarchy. In the Inspector, note the list of Components 
 3. Default-Material
     * Plain white material that comes as a default on primitive objects.
 
+Let's alter the **Transform** of the Cube first. Let's set the **position** to (0,0,0), the **rotation** to (0,0,0), and the **scale** to (8,1,1).
 
+ 
 
 
 
