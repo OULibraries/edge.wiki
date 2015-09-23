@@ -8,6 +8,8 @@ This is a workshop designed to introduce students to the basic concepts/software
 * Explain the hardware and software used in VR Development at OU.
 * Create a simple game using physics and input controls in order to demonstrate knowledge of Unity workflows that  drive VR development.
 
+***
+
 # The Lesson
 ## The Tools
 ### Hardware
@@ -97,6 +99,14 @@ Select **Cube** in the Hierarchy. In the Inspector, note the list of Components 
     * Plain white material that comes as a default on primitive objects.
 
 Let's alter the **Transform** of the Cube first. Let's set the **position** to (0,0,0), the **rotation** to (0,0,0), and the **scale** to (8,1,1).
+
+
+
+
+
+
+***
+
 
  
 
