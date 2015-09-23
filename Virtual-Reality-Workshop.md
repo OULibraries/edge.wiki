@@ -102,6 +102,43 @@ Let's alter the **Transform** of the Cube first. Let's set the **position** to (
 
 
 
+### C# script we'll eventually write: 
+
+using UnityEngine;
+using System.Collections;
+
+public class BallMovement : MonoBehaviour {
+
+	public float speed;
+	public float jump = 15f;
+	private bool grounded = false;
+
+	// Update is called once per frame
+	void Update () {
+	
+		if (Input.GetKey ("d")) {
+			this.GetComponent<Rigidbody>().AddForce(Camera.main.transform.right * speed);
+		}
+
+		if (Input.GetKey ("a")) {
+			this.GetComponent<Rigidbody>().AddForce(-Camera.main.transform.right * speed);
+		}
+
+		if (Input.GetKeyDown ("space") && (grounded == true)) {
+			this.GetComponent<Rigidbody>().AddForce(Camera.main.transform.up * jump * 100);
+			grounded = false;
+		}
+
+		if (this.transform.position.y < -4) {
+			this.transform.localPosition = new Vector3(0f,2f,0f);
+		}
+	
+	}
+	void OnCollisionEnter (Collision hit)
+	{
+		grounded = true;
+	}
+}
 
 
 
