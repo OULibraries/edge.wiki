@@ -39,3 +39,19 @@ Don't be led to believe that Arduinos are the be-all and end-all of microcontrol
 *Images: Sparkfun CC BY-NC-SA*
 
 The Arduino platform supports all four of the chips above.  A primary consideration when choosing a microcontroller to use is the cost of each chip compared to how it will be used. From left to right, the ATtiny85 costs on the order of $3 and can be dropped into a breadboard for easy prototyping. Likewise, ATtiny84 also costs on the order of $3 and has a few more pins. The Atmel328 has more pins still and costs on the order of $5. The most powerful of the group, the ATMega2561 only comes in a surface mount package and costs on the order of $11. On their own, each of these chips would need to be programmed using a chip programmer, something that is handled for you by an Arduino UNO or the Sparkfun RedBoard. Comparing price to the device's intended use is important if you are considering mass producing your widget, but of little concern for one-off projects.  Therein lies another facet of Arduino's beauty.  It is a very cheap, extremely easy-to-use, powerful-enough microcontroller for many hobbyist purposes. So cheap and versatile, in fact, that sacrificing an Arduino UNO board (~$25) to embed in a project is commonplace among hobbyist and artists, even though it is not the most cost-effective means of implementation. In cases like these the difference in price between an UNO (~$25) and an Atmel328 (~$5) is what we are most often willing to pay for the convenience of the Arduino platform.
+
+#Potential Uses#
+List project ideas here:
+Make
+Hackaday
+Adafruit
+Sparkfun
+Twitter search: Arduino
+
+#I/O#
+Analog input
+Analog output
+digitalRead()
+digitalWrite()
+Serial.print()
+PWM
