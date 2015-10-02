@@ -5,7 +5,17 @@ These notes are intended to be used by an instructor of a short Arduino-based in
 
 
 #Overview#
-In this two-hour workshop you will learn all you need to know to begin working with microcontrollers. We will begin by introducing you to the Arduino itself and its development environment. We will compare and contrast the Arduino UNO to the Sparkfun Redboard. We will point you towards the Arduino website where you will find official Arduino documentation and example code. We will finish by blinking lights and taking readings from basic sensors.
+In this two-hour workshop you will learn all you need to know to begin working with microcontrollers. We will begin by introducing simple circuits, and the the Arduino microcontroller itself and its programming language. We will compare and contrast the Arduino UNO to the Sparkfun Redboard. We will point you towards the Arduino website where you will find official Arduino documentation and example code. We will finish by blinking lights and taking readings from basic sensors.
+
+# Circuits
+
+Talk about DC circuit +/-, breadboards. Quick overview of circuit diagrams. Maybe copper tape?
+
+# Transistors
+
+An electronic switch. Show demo board with and & or gates?
+
+An Arduino (and your cell phone, calculator, computer) is just thousands of transistors wired up to give us various capabilities to turn gates on and off.  By turning these thousands of gates on and off in know ways we are able to control input/output pins based on programming logic we define.
 
 #What is a microcontroller#
 A microcontroller is a bare-bones, computer. Its processor, RAM, and [non-volatile memory](https://en.wikipedia.org/wiki/Non-volatile_memory) are all contained on a single chip. Microcontrollers are typically used for controlling and/or sensing things in the physical world. They can be found in many common devices. Microwave ovens, calculators, printers, digital watches, etc. The actual microcontroller in Arduino UNO (blue) and the Sparkfun Digital Sandbox (red), pictured below, is the Atmel ATmega328. We often (and will in this course) refer to the Arduino itself as a microcontroller. However, know that the "Arduino" is made up of the ATmega328 microcontroller, an FTDI USB chip, the printed circuit board (PCB), female pin headers, and software called a "bootloader".  Everything on the blue circuit board pictured below except the long rectangular chip aims to make working with that chip, the ATmega328 microcontroller, easy. The whole package, the ATmega328 microcontroller and its support features are what we call an Arduino. With that distinction made we will begin to use the terms "microcontroller" and "Arduino" interchangeably.  
@@ -40,18 +50,25 @@ Don't be led to believe that Arduinos are the be-all and end-all of microcontrol
 
 The Arduino platform supports all four of the chips above.  A primary consideration when choosing a microcontroller to use is the cost of each chip compared to how it will be used. From left to right, the ATtiny85 costs on the order of $3 and can be dropped into a breadboard for easy prototyping. Likewise, ATtiny84 also costs on the order of $3 and has a few more pins. The Atmel328 has more pins still and costs on the order of $5. The most powerful of the group, the ATMega2561 only comes in a surface mount package and costs on the order of $11. On their own, each of these chips would need to be programmed using a chip programmer, something that is handled for you by an Arduino UNO or the Sparkfun RedBoard. Comparing price to the device's intended use is important if you are considering mass producing your widget, but of little concern for one-off projects.  Therein lies another facet of Arduino's beauty.  It is a very cheap, extremely easy-to-use, powerful-enough microcontroller for many hobbyist purposes. So cheap and versatile, in fact, that sacrificing an Arduino UNO board (~$25) to embed in a project is commonplace among hobbyist and artists, even though it is not the most cost-effective means of implementation. In cases like these the difference in price between an UNO (~$25) and an Atmel328 (~$5) is what we are most often willing to pay for the convenience of the Arduino platform.
 
+
+#I/O#
+* digitalRead() - is a button pressed or not?
+* Serial.println()
+* digitalWrite() - turn LED on, off with some perceptible delay
+* analogWrite() - PWM to dim/brighten LED
+* Analog input - Show photoresistor's voltage on Serial Console
+
+
 #Potential Uses#
+* examples of microcontrollers in use
+  * 3D printers in The EDGE are driven by Arduinos
+  * UAV/Drones
+  * Clocks
+  * Smart toasters
+  * Anything!!!
 List project ideas here:
 Make
 Hackaday
 Adafruit
 Sparkfun
 Twitter search: Arduino
-
-#I/O#
-Analog input
-Analog output
-digitalRead()
-digitalWrite()
-Serial.print()
-PWM
