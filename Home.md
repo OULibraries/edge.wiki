@@ -2,7 +2,7 @@ Welcome to The Edge wiki. This site will help you learn about the various compon
 
 ## What is The EDGE?
 
-From the outset, uptake of emerging technologies by students and instructors has been hampered by the false perception that such tools required advanced training; or expensive equipment; or constant oversight (e.g. strict staffing models). ****The demystification of some particularly open-ended or empowering technologies, then, is the goal of the new OU Libraries EDGE space****.
+From the outset, uptake of emerging technologies by students and instructors has been hampered by the false perception that such tools required advanced training; or expensive equipment; or constant oversight (e.g. strict staffing models). ***The demystification of some particularly open-ended or empowering technologies, then, is the goal of the new OU Libraries EDGE space***.
 
 The EDGE is another step towards solidifying OU Libraries’ role as the intellectual crossroads of the University. With an ongoing workshop series, flexible hours, and the latest technology platforms, researchers and instructors can leverage the EDGE to engage with and deploy the latest technology for the benefit of the OU community. 
 
