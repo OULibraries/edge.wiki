@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/4cvtrby6vwh288j/EDGE_logo_JPG.jpg?dl=0)
+![](https://s3.amazonaws.com/libapps/accounts/16607/images/EDGE_logo_JPG.jpg)
 
 Welcome to The Edge wiki. This site will help you learn about the various components of The EDGE lab in Bizzell Library.
 
