@@ -30,3 +30,5 @@ Come to one of our 1-2hour workshops and learn about these exciting technologies
 
 * [[What is a Microcontroller?]]
 * [[SparkFun Inventor Kits]]
+
+![](https://s3.amazonaws.com/libapps/accounts/16607/images/LibrariesLogo_new.png)
