@@ -16,6 +16,7 @@ Come to one of our 1-2hour workshops and learn about these exciting technologies
 ##  Virtual Reality
 * [[OVAL]]
 * [[Developing for Virtual Reality]]
+* [[VR Videos]]
 
 ## 3D Printing
 
