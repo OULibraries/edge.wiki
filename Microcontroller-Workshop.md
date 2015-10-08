@@ -11,6 +11,29 @@ In this two-hour workshop you will learn all you need to know to begin working w
 
 Talk about DC circuit +/-, breadboards. Quick overview of circuit diagrams. Maybe copper tape?
 
+**Charge:** An object is said to be negatively charged if it has an excess of electrons, and is otherwise positively charged or uncharged. -measured in units of Coulombs. 1 coulomb = 6.241×10^18 electrons.
+
+**Voltage:** Electric potential difference, electric pressure, can be thought to be the desire of charge to move from an area of relative high potential (positive) to an area of low potential (negative). -measured in units of volts.
+
+**Current:** When charges move, as they are compelled to do where a voltage exists. -measured in units of amperes or amps. 1 amp = 1 coulomb flowing past a given point in 1 second.
+
+**Resistance:** The ability of a material to *resist* the flow of current. -measured in units of ohms.
+
+**Ohm's Law:** voltage = current × resistance
+
+[[http://www.johns-jokes.com/afiles/images/ohms-law.jpg|width=300px]]
+[[http://imgs.xkcd.com/comics/urgent_mission.png|width=300px]]
+
+*Images: left, http://www.johns-jokes.com/Ohms-Law-Explained; right, XKCD https://xkcd.com/567/ CC BY-NC*
+
+For our purposes, it does not matter, but if you read the previous definitions of charge and voltage closely, you might notice that they don't quite jive. See this article on [conventional current flow](http://www.allaboutcircuits.com/textbook/direct-current/chpt-1/conventional-versus-electron-flow/) for an explanation.
+
+For current to flow in an electric circuit, the circuit itself must be made up of a continuous loop of a conductive material. If ever there is a discontinuity in a circuit, current will no longer flow. To make assembling electric circuits easy, we'll be using solderless breadboards. These allow us to connect components without having to solder or otherwise permanently connect them. A breadboard, is made up of a series of holes where all holes in a given row are electrically connected such that a wire in the first hole of a row is electrically connected to the second hole and likewise all other holes in a row. Similarly, each row of holes is also electrically insulated from all other rows. See the image below of the exposed clips on the back side of a breadboard. 
+
+[[https://cdn.sparkfun.com/assets/3/d/f/a/9/518c0b34ce395fea62000002.jpg|width=500px]] 
+
+*Image: Sparkfun CC BY-NC-SA*
+
 # Transistors
 
 An electronic switch. Show demo board with and & or gates?
