@@ -100,9 +100,43 @@ Select **Cube** in the Hierarchy. In the Inspector, note the list of Components 
 
 Let's alter the **Transform** of the Cube first. Let's set the **position** to (0,0,0), the **rotation** to (0,0,0), and the **scale** to (8,1,1).
 
+Alter the **Transform** of the Sphere to (0,2,0)
 
+Add RigidBody to both: 
+**Add Component > Physics > RigidBody**
 
-### C# script we'll eventually write: 
+Freeze Rotation and Location of Cube, remove Gravity.
+
+### C# Scripting
+We want to move the ball around when we get inputs. Here's a quick way to do that:
+```
+using UnityEngine;
+using System.Collections;
+
+public class BallMovement : MonoBehaviour {
+
+	public float speed;
+
+	// Update is called once per frame
+	void Update () {
+	
+		if (Input.GetKey ("d")) {
+			this.GetComponent<Rigidbody>().AddForce(Camera.main.transform.right * speed);
+		}
+
+		if (Input.GetKey ("a")) {
+			this.GetComponent<Rigidbody>().AddForce(-Camera.main.transform.right * speed);
+		}
+    }
+}
+```
+Now we want to add a "reset" when the ball falls off. Add these lines:
+```
+		if (this.transform.position.y < -4) {
+			this.transform.localPosition = new Vector3(0f,2f,0f);
+		}
+```
+How about a jump feature? The C# script we've written should look like this: 
 
 ```
 using UnityEngine;
@@ -141,8 +175,21 @@ public class BallMovement : MonoBehaviour {
 	}
 }
 ```
+### Making it VR
+What separates VR from a regular game? Essentially, the sort of camera we're using. This is something we can download from Oculus, but here's a quick Dropbox link to the stuff we need.
+### https://goo.gl/KB24Vr
 
+Assets > Import Package > Custom Package...
 
+Then import "OculusUtilities.unitypackage" to get a whole bunch of Oculus assets added to the scene.
+
+Remove the Main Camera.
+
+Add the OVRPlayerController Prefab.
+
+Uncheck "OVR Debug Info" to deactivate it.
+
+Now we've got VR.
 
 ***
 
