@@ -191,6 +191,14 @@ Uncheck "OVR Debug Info" to deactivate it.
 
 Now we've got VR.
 
+### Building the Game
+
+Once we've built our game, we want to be able to play it as a standalone app or executable. To do that:
+
+File > Build Settings...
+
+This will give us a window with options for exporting to all kinds of systems. The easiest for us, though, is "PC, Mac, & Linux Standalone." From there, we can mess with a few options, and then export our game to play outside of Unity.
+
 ***
 
 
