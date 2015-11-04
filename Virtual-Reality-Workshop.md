@@ -197,46 +197,4 @@ Once we've built our game, we want to be able to play it as a standalone app or 
 
 File > Build Settings...
 
-This will give us a window with options for exporting to all kinds of systems. The easiest for us, though, is "PC, Mac, & Linux Standalone." From there, we can mess with a few options, and then export our game to play outside of Unity.
-
-***
-
-
- 
-
-
-
-
-
-
-
-
-## What is Virtual Reality?
-
-### The Tools
-
-
-###Benefits of VR
-
-Scale and perspective are completely (and instantaneously) malleable in this virtual space, and data layers can be activated and made visible at will. The experience literally emulates being embedded in the environment with all the motions of you body emulated in the environment. Most important, we are networking the units together so users can be located anywhere and yet be connected together, and with a teacher/instructor for the learning experience.
-
-###Step By Step 
-Prefab primitive + skymap + OVR package import - to start
-First, of course, "Create Project", then import assets/packages
-Find material for prefab primitives
-Build tether script to tie together primitives
-Modify gravity component to allow for slow fall
-hit play + deal with any compile errors
-
-### OVAL
-
-Current collaborators include (among others) the OU's College of Architecture, who are incorporating the technology into their coursework as early as Spring 2016; an interdisciplinary research team at Cornell University, who have shared their research data on the feasibility of cell-membrane like structures on Titan (Saturn's moon) for interactive visualization; NASA Goddard – who are gleaning insight on the interaction of stellar wind given off by a binary star system via 3D models; and, finally, the Sam Noble Museum of Natural History, who are exploring the tool as a means to analyze archaeological specimens.
-
-### How You Can Help
-
-* Hardware
-
-* Feature Requests
-
-* 
-
+This will give us a window with options for exporting to all kinds of systems. The easiest for us, though, is "PC, Mac, & Linux Standalone." From there, we can mess with a few options, and then press "Build" to export our game to play outside of Unity.
