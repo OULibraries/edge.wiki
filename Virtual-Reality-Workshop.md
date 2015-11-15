@@ -27,9 +27,9 @@ This is a workshop designed to introduce students to the basic concepts/software
 
 ### Software
 * Unity & MonoDevelop/Visual Studio
-    * Free, what we currently use.
+    * Free (for personal edition), what we currently use.
 * Unreal
-    * Free, not implemented here yet.
+    * Free (for personal edition), not implemented here yet.
 
 ## Unity - Currently version 5.2.1
 When we talk about VR development, we're really talking about game development. Oculus and other VR technologies are born from and driven by the world of video games, so we use video game development tools to create VR experiences. The most important of these is Unity, which will be a large focus in the workshop today.
