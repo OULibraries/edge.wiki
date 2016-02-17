@@ -1,1 +1,1 @@
-Bed leveling instructions can be found at the [LulzBot Website](https://www.lulzbot.com/support/taz-bed-leveling)
+[libraries.ou.edu/edge](libraries.ou.edu/edge)
