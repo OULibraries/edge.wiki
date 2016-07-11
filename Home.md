@@ -17,7 +17,7 @@ The Edge currently offers the following 1-2 hour workshops to learn about new, e
 * [[Introduction to Electronics]]
 
 ##  Extended Resources
-We also provide more in-depth resources for students and faculty to further explore the exciting technologies the EDGE currently offers or provides access to.
+We also provide more in-depth resources for students, staff, and faculty to further explore the exciting technologies the EDGE currently offers or provides access to.
 
 * [[Virtual Reality]]
   * [[OVAL]]
