@@ -1,1 +1,1 @@
-[libraries.ou.edu/edge](https://libraries.ou.edu/edge)
+Visit us on the [EDGE website!](https://libraries.ou.edu/edge)
