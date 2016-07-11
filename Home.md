@@ -13,7 +13,7 @@ The Edge currently offers the following 1-2 hour workshops to learn about new, e
 
 * [[The Edge Overview]]
 * [[VR @ OU]]
-* [[Introduction to 3D Printing]]
+* [Introduction to 3D Printing]([[3D Printing#Workshop]])
 * [[Introduction to Electronics]]
 
 ##  Extended Resources
