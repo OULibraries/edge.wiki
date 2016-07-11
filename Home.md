@@ -8,27 +8,34 @@ From the outset, uptake of emerging technologies by students and instructors has
 
 The EDGE is another step towards solidifying OU Libraries’ role as the intellectual crossroads of the University. With an ongoing workshop series, flexible hours, and the latest technology platforms, researchers and instructors can leverage the EDGE to engage with and deploy the latest technology for the benefit of the OU community. 
 
-## Getting Started workshops
-Come to one of our 1-2 hour workshops and learn about these exciting technologies and how you can get started with them. These workshops are open to all OU students, staff & faculty.
+## Interactive Workshops
+The Edge currently offers the following 1-2 hour workshops to learn about new, exciting technologies and how you can get started with them. These workshops are open to all OU students, staff & faculty.
 
-* [[3D Print Workshop]]
-* [[Virtual Reality Workshop]]
-* [[Microcontroller Workshop]]
+* [[The Edge Overview]]
+* [[VR @ OU]]
+* [[Introduction to 3D Printing]]
+* [[Introduction to Electronics]]
 
-##  Virtual Reality
-* [[OVAL]]
-* [[Developing for Virtual Reality]]
-* [[VR Videos]]
+##  Extended Resources
+We also provide more in-depth resources for students and faculty to further explore the exciting technologies the EDGE currently offers or provides access to.
 
-## 3D Printing
+* [[Virtual Reality]]
+  * [[OVAL]]
+  * [[Google Cardboard]]
+  * [[Developing for Virtual Reality]]
+  * [[Videos in Virtual Reality]]
 
-* [[What is a 3D printer?]]
-* [[3D Printers]]
-* [[Lynda.com Training Videos]]
+* [[3D Printing]]
+  * [[What is a 3D printer?]]
+  * [[Types of 3D Printers]]
+  * [[Lynda.com Training Videos]]
 
-## Microcontrollers
+* [[Electronics]]
+  * [[What is a Microcontroller?]]
+  * [[Using a SparkFun Inventor Kit]]
 
-* [[What is a Microcontroller?]]
-* [[SparkFun Inventor Kits]]
 
+***
+Sponsored by
 ![](https://s3.amazonaws.com/libapps/accounts/16607/images/LibrariesLogo_new.png)
+***
