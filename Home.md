@@ -36,6 +36,5 @@ We also provide more in-depth resources for students, staff, and faculty to furt
 
 
 ***
-Sponsored by
 ![](https://s3.amazonaws.com/libapps/accounts/16607/images/LibrariesLogo_new.png)
 ***
