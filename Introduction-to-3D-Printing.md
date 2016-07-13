@@ -23,7 +23,7 @@ The Edge currently offers students, faculty, and staff access to the following f
   <img src="http://www.explorelabs.com/media/catalog/product/s/f/sfe-13256-02.jpg" alt="Lulzbot Mini - Image"></img>
 </p>
 
-The twins. By far our most popular printers, both printer deliver printed objects with a maximum balance of both quality and time efficiency.
+The twins. By far our most popular printers, both printers deliver printed objects with a maximum balance of both quality and time efficiency.
 
 * Print volume is 152mm x 152mm x 158mm (6in x 6in x 6.2in)
 * Average print time is anywhere from 4-12 hours depending on the model.
