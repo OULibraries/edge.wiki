@@ -22,7 +22,6 @@ We also provide more in-depth resources for students, staff, and faculty to furt
   * [OVAL](../wiki/VR-@-OU#oval)
   * [Google Cardboard](../wiki/VR-@-OU#google-cardboard)
   * [Developing for Virtual Reality](../wiki/VR-@-OU#development)
-  * [Videos in Virtual Reality](../wiki/VR-@-OU#videos)
 
 * [3D Printing](../wiki/Introduction-to-3D-Printing)
   * [What is a 3D printer?](../wiki/Introduction-to-3D-Printing#what-is-a-3d-printer)
