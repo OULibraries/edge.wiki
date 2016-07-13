@@ -1,4 +1,0 @@
-3D printers are rapid prototyping technology that enable users to take 3D models and designs and translate them into physical objects. They're being used for a wide array of applications beyond just industrial prototyping. They open up a wide array of possibilities from one-off parts to iterative design, engineering, and artistic expression. Here at The Edge we have a variety of 3D printers which use low-cost PLA filament, enabling library patrons to explore and test the possibilities of the technology.
-
-## How do I get started?
-The Lulzbot support page has a good set of tutorials on [Getting Started](https://www.lulzbot.com/support/what-3d-printing) with 3D printing. Should you need more assistance please contact an Edge Lab assistant for a one-on-one tutorial time.
