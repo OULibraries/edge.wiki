@@ -16,10 +16,25 @@ The most common 3D printers utilize one of two technologies: FDM (Fused Depositi
 
 The Edge currently offers students, faculty, and staff access to the following four FDM printers, all with varying specifications and abilities.
 
-**Lulzbot Mini**
+<h3 align="center">
+  <strong>Lulzbot Mini</strong>
+</h3>
+<p align="center">
+<img src="http://www.explorelabs.com/media/catalog/product/s/f/sfe-13256-02.jpg" alt="Lulzbot Mini - Image"></img>
+</p>
 
-![Lulzbot Mini Image](https://www.lulzbot.com/sites/default/files/mini_frontal_transparent_scaled_padded.png)
+The Edge currently has two Lulzbot Mini printers, both with a maximum print area of 152mm x 152mm x 158mm (6in x 6in x 6.2in). They are by far our most popular printers, delivering printed objects with both maximum quality and time efficiency.
+
+Average print time is anywhere from 4-12 hours depending on the model.
+**Compatible Materials:** ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze and copper filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910.
+
 
 **Lulzbot Taz 5**
 
+The big horse of our 3D printing fleet. Use of the Taz 5 is generally limited to printed objects that require a very minute level of detail, or for prints that will not fit within the print dimensions of our other printers.
+
+Average print time is anywhere from 4-12 hours depending on the model.
+
 **Makerbot Replicator 2**
+
+  ![Makerbot Replicator 2 - Image](http://i.imgur.com/yHTcBQo.png)
