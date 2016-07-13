@@ -20,21 +20,44 @@ The Edge currently offers students, faculty, and staff access to the following f
   <strong>Lulzbot Mini</strong>
 </h3>
 <p align="center">
-<img src="http://www.explorelabs.com/media/catalog/product/s/f/sfe-13256-02.jpg" alt="Lulzbot Mini - Image"></img>
+  <img src="http://www.explorelabs.com/media/catalog/product/s/f/sfe-13256-02.jpg" alt="Lulzbot Mini - Image"></img>
 </p>
 
-The Edge currently has two Lulzbot Mini printers, both with a maximum print area of 152mm x 152mm x 158mm (6in x 6in x 6.2in). They are by far our most popular printers, delivering printed objects with both maximum quality and time efficiency.
+The twins. By far our most popular printers, both printer deliver printed objects with a maximum balance of both quality and time efficiency.
 
+Print volume is 152mm x 152mm x 158mm (6in x 6in x 6.2in)
 Average print time is anywhere from 4-12 hours depending on the model.
-**Compatible Materials:** ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze and copper filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910.
 
+**Compatible Materials:** 1.75mm or 3mm ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze and copper filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910.
 
-**Lulzbot Taz 5**
+***
+
+<h3 align="center">
+  <strong>Lulzbot Taz 5</strong>
+</h3>
+<p align="center">
+  <img src="https://idea2product.net/wp-content/uploads/pic4_ent.jpg" alt="Lulzbot Taz 5 - Image"></img>
+</p>
 
 The big horse of our 3D printing fleet. Use of the Taz 5 is generally limited to printed objects that require a very minute level of detail, or for prints that will not fit within the print dimensions of our other printers.
 
+Print volume is 290mm x 275mm x 250mm (11.4in x 10.8in x 9.8in)
 Average print time is anywhere from 4-12 hours depending on the model.
 
-**Makerbot Replicator 2**
+**Compatible Materials:** 1.75mm or 3mm ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze and copper filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910.
 
-  ![Makerbot Replicator 2 - Image](http://i.imgur.com/yHTcBQo.png)
+***
+
+<h3 align="center">
+  <strong>Makerbot Replicator 2</strong>
+</h3>
+<p align="center">
+  <img src="http://www.proto3000.com/assets/uploads/Images/ProductImages/Makerbot_Replicator2.png" alt="Makerbot Replicator 2 - Image"></img>
+</p>
+
+The unloved child. Prone to breaking, the Makerbot Replicator 2 was one of the first consumer-viable 3D printers for home use, and as such is considered a relic compared to our Lulzbots. Prints using this machine are usually only attempted under special request or as a last resort for time-sensitive deadlines.
+
+Print volume is 284mm x 155mm x 152mm (11.2in x 6.1in x 6in)
+Average print time is anywhere from 4-12 hours depending on the model.
+
+**Compatible Materials:** 1.75mm PLA
