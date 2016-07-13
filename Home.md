@@ -30,8 +30,8 @@ We also provide more in-depth resources for students, staff, and faculty to furt
   * [Getting started with 3D printing](../wiki/Introduction-to-3D-Printing#getting-started)
 
 * [Electronics](../wiki/Introduction-to-Electronics)
-  * [[What is a Microcontroller?](../wiki/Introduction-to-Electronics#what-is-a-microcontroller)
-  * [[Using a SparkFun Inventor Kit](../wiki/Introduction-to-Electronics#sparkfun-inventor-kits)
+  * [What is a Microcontroller?](../wiki/Introduction-to-Electronics#what-is-a-microcontroller)
+  * [Using a SparkFun Inventor Kit](../wiki/Introduction-to-Electronics#sparkfun-inventor-kits)
 
 
 ***
