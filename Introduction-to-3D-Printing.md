@@ -25,8 +25,8 @@ The Edge currently offers students, faculty, and staff access to the following f
 
 The twins. By far our most popular printers, both printer deliver printed objects with a maximum balance of both quality and time efficiency.
 
-Print volume is 152mm x 152mm x 158mm (6in x 6in x 6.2in)
-Average print time is anywhere from 4-12 hours depending on the model.
+* Print volume is 152mm x 152mm x 158mm (6in x 6in x 6.2in)
+* Average print time is anywhere from 4-12 hours depending on the model.
 
 **Compatible Materials:** 1.75mm or 3mm ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze and copper filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910.
 
@@ -41,8 +41,8 @@ Average print time is anywhere from 4-12 hours depending on the model.
 
 The big horse of our 3D printing fleet. Use of the Taz 5 is generally limited to printed objects that require a very minute level of detail, or for prints that will not fit within the print dimensions of our other printers.
 
-Print volume is 290mm x 275mm x 250mm (11.4in x 10.8in x 9.8in)
-Average print time is anywhere from 4-12 hours depending on the model.
+* Print volume is 290mm x 275mm x 250mm (11.4in x 10.8in x 9.8in)
+* Average print time is anywhere from 4-12 hours depending on the model.
 
 **Compatible Materials:** 1.75mm or 3mm ABS, PLA, HIPS, PVA, wood filled filaments, Polyester (Tritan), PETT, bronze and copper filled filaments, Polycarbonate, Nylon, PETG, conductive PLA and ABS, UV luminescent filaments, PCTPE, PC-ABS, Alloy 910.
 
@@ -57,7 +57,7 @@ Average print time is anywhere from 4-12 hours depending on the model.
 
 The unloved child. Prone to breaking, the Makerbot Replicator 2 was one of the first consumer-viable 3D printers for home use, and as such is considered a relic compared to our Lulzbots. Prints using this machine are usually only attempted under special request or as a last resort for time-sensitive deadlines.
 
-Print volume is 284mm x 155mm x 152mm (11.2in x 6.1in x 6in)
-Average print time is anywhere from 4-12 hours depending on the model.
+* Print volume is 284mm x 155mm x 152mm (11.2in x 6.1in x 6in)
+* Average print time is anywhere from 1 hour to Eternity depending on the model and the alignment of the stars.
 
 **Compatible Materials:** 1.75mm PLA
