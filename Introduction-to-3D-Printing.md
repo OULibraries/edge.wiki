@@ -10,7 +10,7 @@ The most common 3D printers utilize one of two technologies: FDM (Fused Depositi
 
 **FDM** printers are the most common 3D printers available today because they're cheap, simple to operate, and cost-effective. It's easiest to think of a FDM printer as a hot glue gun that constructs a model layer-by-layer by tracing the shape of your object while depositing material onto the print bed, slightly raising it's Z-axis after the layer is complete, and starting the process over until you have a finished product
 
-**SLA** printers operate almost the same as an FDM printer, but rather prints your product upside-down using a combination of special resin and a laser diode. A SLA printer begins by soaking the print bed in a vat of resin while a laser diode traces the shape of your design. After the layer is completely traced, the model ever-so-slightly moves it's Z-Axis and then repeats the process.
+**SLA** printers operate almost the same as an FDM printer, but rather prints your product upside-down using a combination of special resin and a laser diode. A SLA printer begins by soaking the print bed in a vat of resin while a laser diode traces the shape of your design. After the layer is completely traced, the model ever-so-slightly moves it's Z-Axis and then repeats the process after the layer solidifies.
 
 ##Getting Started
 
@@ -73,6 +73,14 @@ A 3D model is typically represented by the computer as a series of interconnecte
 
 ![A Wireframe](http://i.imgur.com/JGtewEE.png)
 
+There are many sites where you can download 3D models of objects scanned or designed by others, some include:
+
+* [The British Museum](https://sketchfab.com/britishmuseum)
+* [The Smithsonian](http://3d.si.edu/browser)
+* [Thingiverse](http://www.thingiverse.com/)
+* [The NIH 3D Print Exchange] (http://3dprint.nih.gov/)
+* [The NASA 3D Resources Repository] (http://nasa3d.arc.nasa.gov/models)
+
 ### Slicing
 In order to print a 3D model on a 3D printer, it is necessary to take the 3D model and turn it into a series of 2D slices of the underlying 3D object. This is largely automatic in most easy to use 3D printing software, but it is important to understand that a lot of the settings that control the quality and speed of a print are applied at the time that the model is sliced. As 3D models can represent any imaginable usage of 3D space, there can be limits to what is physically printable. To help alleviate this, some slicers will print what is called "support material", this is sacrificial material (material you'll remove after the print) which is just there to help the printed part not sag under its own weight while it is being printed. Remember we're dealing with molten plastic here. Tweaking of slicing parameters is a pretty advanced topic. However, when you're done slicing a model you produce a [GCode](https://en.wikipedia.org/wiki/G-code) File. GCode takes the STL file and translates it into specific movement commands on the 3D printer. So a GCode file is really specific instructions to a specific printer that describes all of the movements it should make to reproduce the part(s) that you'd like printed. These days there are classes of printers that speak similar versions of GCode, but there is enough variation that you need to make sure you're producing the appropriate kind of GCode for the printer you'll be printing on.
 
@@ -89,8 +97,6 @@ Support material is material that is laid down in order to support areas where t
 
 ![Support Material](http://i.imgur.com/6cqubvo.png)
 
-
-
 ### The filament
 Filament is extruded plastic which is extruded at a uniform size and wound to a spool. These spools can be loaded into the 3D printer which will then extrude them. Slicing software will often let you set the particular type of Filament you're using (choosing from common types). Here at The EDGE we tend to use PLA filament as it has lower odor (because it is derived from Corn), but our printers are capable of printing with a wide range of filament types. It is possible to print with ABS and HIPS filament at the EDGE as well, but we recommend you begin with PLA. PLA filament has one down-side, it can become exceptionally brittle and will sometimes break mid-print. To aleviate this do not use the feeder tube (on the Lulzbot TAZ 5) and just allow the extruder to pull directly from the spool.  Before you start a print job on your own it is always a good idea to look at the spool and make sure your GCode and printer settings are appropriate for the type of filament you've chosen. When you have selected a filament color and type, you always want to double-check that the temperature you have configured is appropriate for the filament you're loading.  If the temperature is too hot you could cause a poor and messy print, if it is too low the filament will not extrude and you could gum up the extruder mechanism.  Lets learn more about the extruder.
 
@@ -101,8 +107,9 @@ This is the extruder assembly:
 
 ![The TAZ 5's extruder](http://i.imgur.com/BsclbpQ.png)
 
-A hobbed bolt: 
-![Hobbed Bolt](https://www.lulzbot.com/sites/default/files/styles/uc_product_full/public/p/newimages/2012/11/DSC_0016.JPG?itok=_iRocYc9)
+A hobbed bolt:
+
+![Hobbed Bolt](http://airwolf3d.com/shop/media/catalog/product/cache/1/thumbnail/800x600/9df78eab33525d08d6e5fb8d27136e95/3/d/3d-printer-hobbed-bolt1.jpg)
 
 ### Printer Bed 
 The Lulzbot printers have heated bed assemblies, these help with the initial adhesion of the part to the bed, and they also help with part removal when the print job is over. Depending on the type of filament you're using, various bed temperatures can be set during the print and during removal of the part from the bed. Following these guidelines for the filament you're using will help you to ensure high-quality prints.
