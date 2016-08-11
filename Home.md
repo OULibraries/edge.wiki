@@ -27,7 +27,7 @@ We also provide more in-depth resources for students, staff, and faculty to furt
   * [What is a 3D printer?](../wiki/Introduction-to-3D-Printing#what-is-a-3d-printer)
   * [Types of 3D Printers](../wiki/Introduction-to-3D-Printing#types-of-3d-printers)
   * [Getting started with 3D printing](../wiki/Introduction-to-3D-Printing#getting-started)
-  * [Workshop Overview](../wiki/Introduction-to-3D-Printing#workshop-overviews)
+  * [Workshop Overview](../wiki/Introduction-to-3D-Printing#workshop-overview)
 
 * [Electronics](../wiki/Introduction-to-Electronics)
   * [What is a Microcontroller?](../wiki/Introduction-to-Electronics#what-is-a-microcontroller)
