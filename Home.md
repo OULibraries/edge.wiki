@@ -1,6 +1,6 @@
 ![](https://s3.amazonaws.com/libapps/accounts/16607/images/EDGE_logo_JPG.jpg)
 
-Welcome to The Edge wiki. This site will help you learn about the various components of The EDGE lab in Bizzell Library.
+Welcome to the Edge wiki. This wiki will help you learn about the various components of the EDGE lab in Bizzell Library.
 
 ## What is the EDGE?
 
