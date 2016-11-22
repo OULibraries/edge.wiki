@@ -1,6 +1,3 @@
-##OVAL
-###For OVAL information, please visit [the wiki page](../wiki/OVAL).
-
 ## Tilt Brush on the HTC Vive 
 
 <p align="center">
@@ -24,3 +21,6 @@ Google Cardboard is a virtual reality (VR) platform developed by Google for use 
 For more information, please visit the [Google Cardboard Wikipedia page](https://en.wikipedia.org/wiki/Google_Cardboard).
 
 _Google Cardboard is a trademark of Google Inc._
+
+##OVAL
+###For OVAL information, please visit [the wiki page](../wiki/OVAL).
