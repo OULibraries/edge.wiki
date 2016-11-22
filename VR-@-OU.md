@@ -8,7 +8,7 @@ Google Tilt Brush allows you to paint in 3D space using the HTC Vive virtual rea
 
 Come try these amazing technologies at the Edge lab, where we can help you learn how to upload your own 3D environments and 3D models into the painting space, and show you how to save and share your masterpieces. You can also find out more by visiting [Tilt Brush by Google](https://www.tiltbrush.com/) and the [HTC Vive](https://www.vive.com/us/) pages.  
 
-You can check out Tilt Brush in action [here](https://youtu.be/TckqNdrdbgk). 
+You can check out Tilt Brush in action [on YouTube](https://youtu.be/TckqNdrdbgk). 
  
 ##Google Cardboard
 
