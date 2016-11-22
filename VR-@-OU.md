@@ -1,6 +1,18 @@
 ##OVAL
 ###For OVAL information, please visit [the wiki page](../wiki/OVAL).
 
+## Tilt Brush on the HTC Vive 
+
+<p align="center">
+<img src="https://i.ytimg.com/vi/TckqNdrdbgk/maxresdefault.jpg"></img>
+</p>
+
+Google Tilt Brush allows you to paint in 3D space using the HTC Vive virtual reality headset and controllers. Called ["Microsoft Paint for 2020"](https://github.com/OULibraries/edge/wiki/VR-%40-OU/_edit), Tilt Brush is an engaging way to explore the creative potential of virtual reality. 
+
+Come try these amazing technologies at the Edge lab, where we can help you learn how to upload your own 3D environments or 3D models into the painting space. You can also find out more by visiting [Tilt Brush by Google](https://www.tiltbrush.com/) and the [HTC Vive pages](https://www.vive.com/us/).  
+
+You can check out Tilt Brush in action [here](https://youtu.be/TckqNdrdbgk). 
+ 
 ##Google Cardboard
 
 <p align="center">
