@@ -4,7 +4,7 @@
 <img src="https://i.ytimg.com/vi/TckqNdrdbgk/maxresdefault.jpg"></img>
 </p>
 
-Google Tilt Brush allows you to paint in 3D space using the HTC Vive virtual reality headset and controllers. Called ["Microsoft Paint for 2020"](https://github.com/OULibraries/edge/wiki/VR-%40-OU/_edit), Tilt Brush is an engaging way to explore the creative potential of virtual reality. 
+Google Tilt Brush allows you to paint in 3D space using the HTC Vive virtual reality headset and controllers. Called ["Microsoft Paint for 2020"](http://www.terasoltechnologies.com/blog/2016/10/13/tilt-brush-like-microsoft-paint-year-2020/), Tilt Brush is an engaging way to explore the creative potential of virtual reality. 
 
 Come try these amazing technologies at the Edge lab, where we can help you learn how to upload your own 3D environments and 3D models into the painting space, and show you how to save and share your masterpieces. You can also find out more by visiting [Tilt Brush by Google](https://www.tiltbrush.com/) and the [HTC Vive](https://www.vive.com/us/) pages.  
 
